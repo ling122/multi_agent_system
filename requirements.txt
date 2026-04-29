@@ -1,0 +1,19 @@
+# 多Agent协同运营自动化系统 - 依赖包
+
+# Web框架
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# 异步编程
+asyncio>=3.4.3
+
+# 数据验证
+pydantic>=2.0.0
+
+# Cron表达式解析
+croniter>=2.0.0
+
+# 日志 - logging是Python内置模块，无需安装
+
+# 其他工具
+python-multipart>=0.0.6
